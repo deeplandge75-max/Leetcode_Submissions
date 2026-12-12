@@ -9,10 +9,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0018-4sum) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 ## Binary Search
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0004-median-of-two-sorted-arrays) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 ## Divide and Conquer
 |  |
 | ------- |
