@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0018-4sum) |
+| [0128-longest-consecutive-sequence](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0128-longest-consecutive-sequence) |
 | [0268-missing-number](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0268-missing-number) |
 | [0875-koko-eating-bananas](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0875-koko-eating-bananas) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0013-roman-to-integer) |
+| [0128-longest-consecutive-sequence](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0128-longest-consecutive-sequence) |
 | [0268-missing-number](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0268-missing-number) |
 ## String
 |  |
@@ -71,4 +73,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0268-missing-number) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
