@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0191-number-of-1-bits](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0191-number-of-1-bits) |
 ## Math
 |  |
 | ------- |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0078-subsets) |
+| [0191-number-of-1-bits](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0268-missing-number) |
 ## Union-Find
 |  |
