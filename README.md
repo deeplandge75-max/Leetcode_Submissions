@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0013-roman-to-integer) |
 | [0268-missing-number](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0268-missing-number) |
+| [3894-traffic-signal-color](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0014-longest-common-prefix) |
 | [0344-reverse-string](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0344-reverse-string) |
+| [3894-traffic-signal-color](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -120,4 +122,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0054-spiral-matrix) |
+| [3894-traffic-signal-color](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
