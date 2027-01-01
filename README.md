@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0128-longest-consecutive-sequence) |
 | [0268-missing-number](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0268-missing-number) |
 | [0875-koko-eating-bananas](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0875-koko-eating-bananas) |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 ## Binary Search
 |  |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0013-roman-to-integer) |
 | [0268-missing-number](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0268-missing-number) |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [3894-traffic-signal-color](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0013-roman-to-integer) |
 | [0128-longest-consecutive-sequence](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0128-longest-consecutive-sequence) |
 | [0268-missing-number](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0268-missing-number) |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 ## String
 |  |
 | ------- |
@@ -128,4 +131,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0278-first-bad-version) |
+## Counting
+|  |
+| ------- |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+## Number Theory
+|  |
+| ------- |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 <!---LeetCode Topics End-->
