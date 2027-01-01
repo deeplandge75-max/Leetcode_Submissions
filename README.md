@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0268-missing-number](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0278-first-bad-version) |
 | [0875-koko-eating-bananas](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0875-koko-eating-bananas) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 ## Divide and Conquer
@@ -123,4 +124,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0054-spiral-matrix) |
 | [3894-traffic-signal-color](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/3894-traffic-signal-color) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/deeplandge75-max/Leetcode_Submissions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
